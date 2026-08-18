@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GitHub 繁體中文化外掛
 // @namespace    https://github.com/maboloshi/github-chinese
-// @description  簡體中文化 GitHub 介面的部分選單及內容。原作者為樓教主(http://www.52cik.com/)，繁體中文化 GitHub 介面的部分選單及內容。修改者為 Orstudio (https://orstudio.tw/)。
+// @description  將 GitHub 介面部分選單與內容翻譯成繁體中文。原作者為樓教主 (http://www.52cik.com/)，繁體中文化版本由 Orstudio (https://orstudio.tw/) 維護。
 // @copyright    2022, Orstudio (https://orstudio.tw/)
 // @icon         https://github.githubassets.com/pinned-octocat.svg
 // @version      1.1.1
@@ -23,7 +23,7 @@
     'use strict';
 
     var RegExp = GM_getValue("RegExp", 1);
-    var lang = 'zh'; // 中文
+    var lang = 'zh'; // 繁體中文資料表
 
     // 要翻譯的頁面
     var page = getPage();

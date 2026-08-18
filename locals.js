@@ -1,7 +1,7 @@
 /*******************************************************************************
-
-    locals.js - 搭配使用者指令碼外掛`GitHub 中文化外掛`的頁面匹配規則, 翻譯忽略規則,
-                詞條庫檔案
+ 
+    locals.js - 搭配使用者指令碼外掛 `GitHub 繁體中文化外掛` 的頁面匹配規則、翻譯忽略規則、
+                詞彙庫檔案
     Copyright (C) 2016-2021 樓教主 (https://github.com/52cik)
     Copyright (C) 2021-當前 沙漠之子 (https://github.com/maboloshi)
     Copyright (C) 2022-當前 Orstudio (https://orstudio.tw/)
@@ -262,19 +262,59 @@ I18N.zh = {
 
             // 頂部欄 & 小屏左上角下拉欄 (已登入)
             "Dashboard": "儀表板",
-            //"Pull requests": "拉取請求"  // 使用 Selector 規則翻譯
+            "Code": "程式碼",
             "Issues": "議題",
+            "Pull requests": "拉取請求",
+            "Pull request": "拉取請求",
+            "Discussions": "討論",
+            "Actions": "操作",
+            "Projects": "專案",
+            "Security": "安全",
+            "Insights": "洞察",
             "Marketplace": "應用商城",
             "Explore": "探索",
             "Codespaces": "程式碼空間",
             "Sponsors": "贊助",
-
+            "Repository": "儲存庫",
+            "Repositories": "儲存庫",
+            "Organization": "組織",
+            "Organizations": "組織",
+            "Profile": "個人資料",
             "Overview": "概況",
-            "Repositories": "倉庫",
-            "Projects": "專案",
             "Packages": "軟體包",
             "Sponsoring": "贊助",
-
+            "Followers": "追蹤者",
+            "Following": "正在關注",
+            "Saved": "已儲存",
+            "Edit": "編輯",
+            "Delete": "刪除",
+            "Cancel": "取消",
+            "Close": "關閉",
+            "Open": "開啟",
+            "Reopen": "重新開啟",
+            "Create": "建立",
+            "New": "新建",
+            "Update": "更新",
+            "Submit": "提交",
+            "View": "檢視",
+            "Show": "顯示",
+            "Hide": "隱藏",
+            "Search": "搜尋",
+            "Filter": "篩選",
+            "Sort": "排序",
+            "Copy": "複製",
+            "Download": "下載",
+            "Upload": "上傳",
+            "Share": "分享",
+            "More": "更多",
+            "Star": "星標",
+            "Unstar": "取消星標",
+            "Watch": "關注",
+            "Unwatch": "取消關注",
+            "Fork": "複製",
+            "Archive": "存檔",
+            "Publish": "發布",
+            "Unpublish": "取消發布",
 
             // 右上角通知按鈕提示
             "You have no unread notifications": "您沒有未讀通知",
